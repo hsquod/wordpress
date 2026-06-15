@@ -1,0 +1,2 @@
+# wordpress
+Sometheme little bits
